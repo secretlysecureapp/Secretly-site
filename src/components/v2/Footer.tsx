@@ -38,6 +38,8 @@ export default function Footer() {
             <Link to="/contact">{L('contact')}</Link>
             <Link to="/help">{L('help')}</Link>
             <Link to="/support">{L('support')}</Link>
+            {/* Second product of SIA Secretly — brand name, not translated. */}
+            <Link to="/smart-radio">Smart Radio</Link>
           </nav>
           <nav className="ftr__col" aria-label={t('v2.footer.legal')}>
             <div className="ftr__head">{t('v2.footer.legal')}</div>

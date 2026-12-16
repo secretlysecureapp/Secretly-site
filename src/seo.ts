@@ -130,6 +130,31 @@ export const SEO_BY_PATH: Record<string, SeoEntry> = {
     description:
       'What Secretly never collects, what is technically processed to deliver messages, and your rights under GDPR.',
   },
+  '/smart-radio': {
+    title: 'Smart Radio — Free Live Internet Radio for Android',
+    description:
+      'Smart Radio by SIA Secretly: live radio stations from around the world by country and genre, with favorites, alarm clock, sleep timer, equalizer and a widget.',
+  },
+  '/smart-radio/privacy-policy': {
+    title: 'Smart Radio Privacy Policy',
+    description:
+      'What data the Smart Radio app uses, why, which services process it, and how to exercise your rights under GDPR. Operated by SIA Secretly, Latvia.',
+  },
+  '/smart-radio/terms-of-use': {
+    title: 'Smart Radio Terms of Use',
+    description:
+      'The terms for using the Smart Radio app, including the PRO subscription sold through Google Play, radio content and your consumer rights.',
+  },
+  '/smart-radio/content-policy': {
+    title: 'Smart Radio Content & Copyright Policy',
+    description:
+      'How Smart Radio lists public internet radio streams and how stations and rights holders can request removal or correction of a listing.',
+  },
+  '/smart-radio/delete-account': {
+    title: 'Delete Your Smart Radio Account',
+    description:
+      'How to delete your Smart Radio account and data — in the app or by email — what is deleted, what is kept and how long it takes.',
+  },
   '/terms-of-service': {
     title: 'Secretly Terms of Service',
     description:

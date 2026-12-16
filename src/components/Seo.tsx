@@ -1,6 +1,6 @@
 import { Head } from 'vite-react-ssg'
 import { useLocation } from 'react-router-dom'
-import { getSeo, OG_IMAGE } from '../seo'
+import { getSeo, OG_IMAGE, SITE_ORIGIN } from '../seo'
 
 /* ──────────────────────────────────────────────────────────────
    Per-page <head> manager.
@@ -19,6 +19,8 @@ export default function Seo() {
   // in BlogPost.tsx, so the shell-level manager steps aside for them.
   if (pathname.startsWith('/blog/')) return null
   const { title, description, canonical, indexable } = getSeo(pathname)
+  // Smart Radio is a separate product — its pages share its own preview image.
+  const ogImage = pathname.startsWith('/smart-radio') ? `${SITE_ORIGIN}/smart-radio/og.png` : OG_IMAGE
 
   return (
     <Head>
@@ -31,12 +33,12 @@ export default function Seo() {
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonical} />
-      <meta property="og:image" content={OG_IMAGE} />
+      <meta property="og:image" content={ogImage} />
 
       {/* Twitter (per-page) */}
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={OG_IMAGE} />
+      <meta name="twitter:image" content={ogImage} />
     </Head>
   )
 }

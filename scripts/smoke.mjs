@@ -14,6 +14,8 @@ const required = [
   '/', '/download', '/security', '/pricing', '/features', '/compare',
   '/teams', '/help', '/blog', '/blog/how-encryption-works',
   '/privacy-policy', '/terms-of-service',
+  '/smart-radio', '/smart-radio/privacy-policy', '/smart-radio/terms-of-use',
+  '/smart-radio/content-policy', '/smart-radio/delete-account',
 ]
 console.log('Pages:')
 for (const r of required) {
@@ -39,6 +41,9 @@ const checks = [
   [`${DIST}/sitemap.xml`, '/blog/how-encryption-works', 'sitemap includes blog posts'],
   [`${DIST}/manifest.json`, 'icon-512.png', 'manifest references PWA icon'],
   [`${DIST}/pricing/index.html`, '14.99', 'pricing shows correct annual price'],
+  [`${DIST}/smart-radio/index.html`, 'MobileApplication', 'Smart Radio app schema'],
+  [`${DIST}/smart-radio/privacy-policy/index.html`, 'SIA Secretly', 'Smart Radio privacy names the operator'],
+  [`${DIST}/app-ads.txt`, 'pub-3381451797607933', 'app-ads.txt lists the AdMob publisher'],
 ]
 for (const [f, needle, label] of checks) {
   if (existsSync(f) && readFileSync(f, 'utf8').includes(needle)) ok(label)

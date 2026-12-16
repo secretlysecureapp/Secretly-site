@@ -118,6 +118,15 @@ export const routes: RouteRecord[] = [
       /* Google Play Child Safety Standards — ссылка указана в Play Console. */
       { path: 'child-safety',        lazy: () => import('./pages/ChildSafety').then(m => ({ Component: m.default })) },
 
+      /* ── Smart Radio — a separate product of SIA Secretly. Its own section
+           under /smart-radio; the Secretly pages above are untouched.
+           These URLs are referenced by the Google Play listing. ── */
+      { path: 'smart-radio',                lazy: () => import('./pages/smart-radio/SmartRadio').then(m => ({ Component: m.default })) },
+      { path: 'smart-radio/privacy-policy', lazy: () => import('./pages/smart-radio/SrPrivacy').then(m => ({ Component: m.default })) },
+      { path: 'smart-radio/terms-of-use',   lazy: () => import('./pages/smart-radio/SrTerms').then(m => ({ Component: m.default })) },
+      { path: 'smart-radio/content-policy', lazy: () => import('./pages/smart-radio/SrContentPolicy').then(m => ({ Component: m.default })) },
+      { path: 'smart-radio/delete-account', lazy: () => import('./pages/smart-radio/SrDeleteAccount').then(m => ({ Component: m.default })) },
+
       /* ── Backward-compatible redirects from legacy / short slugs.
            Excluded from pre-rendering (see vite.config ssgOptions);
            served via host SPA fallback → client-side redirect. ── */
